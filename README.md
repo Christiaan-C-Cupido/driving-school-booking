@@ -45,4 +45,4 @@ backend, email flow, deployment.
 
 ## Author
 
-**Christiaan C Cupido** · [Portfolio](#) · [LinkedIn](#https://www.linkedin.com/in/christiaan-c-cupido-804ab626b/)
+**Christiaan C Cupido** · [Portfolio](#) · [LinkedIn]([#](https://www.linkedin.com/in/christiaan-c-cupido-804ab626b/))
