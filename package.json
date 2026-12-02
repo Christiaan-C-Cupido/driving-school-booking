@@ -1,0 +1,24 @@
+{
+  "name": "driving-school-booking",
+  "version": "1.0.0",
+  "description": "A one-page web application that lets learner drivers view lesson services and\r book available time slots, while giving the school owner a simple way to\r confirm, decline, or reschedule bookings by email.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Christiaan-C-Cupido/driving-school-booking.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Christiaan-C-Cupido/driving-school-booking/issues"
+  },
+  "homepage": "https://github.com/Christiaan-C-Cupido/driving-school-booking#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
